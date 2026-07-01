@@ -1,0 +1,26 @@
+{
+  "name": "beeceptor-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Production-quality Playwright automation for Beeceptor's pre-screening assignment.",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "report": "playwright show-report"
+  },
+  "engines": {
+    "node": ">=18.18"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.15.0",
+    "@playwright/test": "^1.49.0",
+    "dotenv": "^16.4.7",
+    "eslint": "^9.15.0",
+    "globals": "^15.12.0",
+    "prettier": "^3.4.2"
+  }
+}

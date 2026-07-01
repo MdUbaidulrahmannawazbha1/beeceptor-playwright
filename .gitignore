@@ -1,0 +1,9 @@
+node_modules/
+playwright-report/
+test-results/
+blob-report/
+coverage/
+.env
+.env.local
+.DS_Store
+*.log
